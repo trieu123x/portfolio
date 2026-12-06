@@ -43,6 +43,19 @@ const translations = {
       title: 'experience',
       items: [
         {
+          company:  'IKA-KENSAKI',
+          role:     'AI & Software Engineer',
+          team:     'AI Matching Project',
+          period:   'Aug 2026 – Present',
+          location: 'Hanoi, Vietnam',
+          summary:  'Building a B2B SaaS platform that connects companies with research from Japanese universities, helping businesses find the right researchers and technologies for their needs.',
+          bullets: [
+            'Research matching: a company describes its need and gets a Top 10 of relevant research papers, each with the evidence behind the match',
+            'AI research assistant: a chat that answers questions about the selected research and cites its sources',
+          ],
+          tech: ['Python', 'FastAPI', 'Next.js', 'PostgreSQL', 'RAG', 'AWS'],
+        },
+        {
           company:  'Yopaz',
           role:     'AI Engineer Intern',
           team:     'R&D Team',
@@ -197,6 +210,19 @@ const translations = {
     experience: {
       title: 'kinh-nghiệm',
       items: [
+        {
+          company:  'IKA-KENSAKI',
+          role:     'AI & Software Engineer',
+          team:     'Dự án AI Matching',
+          period:   '08/2026 – Hiện tại',
+          location: 'Hà Nội, Việt Nam',
+          summary:  'Phát triển nền tảng SaaS B2B kết nối doanh nghiệp với các nghiên cứu của trường đại học Nhật Bản, giúp doanh nghiệp tìm đúng nhà nghiên cứu và công nghệ phù hợp với nhu cầu của mình.',
+          bullets: [
+            'Ghép nối nghiên cứu: doanh nghiệp mô tả nhu cầu và nhận về Top 10 nghiên cứu liên quan, kèm bằng chứng cho từng kết quả',
+            'Trợ lý AI: chat hỏi đáp về các nghiên cứu đã chọn, câu trả lời có trích dẫn nguồn',
+          ],
+          tech: ['Python', 'FastAPI', 'Next.js', 'PostgreSQL', 'RAG', 'AWS'],
+        },
         {
           company:  'Yopaz',
           role:     'Thực tập sinh AI Engineer',
