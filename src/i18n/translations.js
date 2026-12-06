@@ -160,8 +160,8 @@ const translations = {
     contact: {
       title:     'contacts',
       cardTitle: 'Message me here',
-      intro1:    "I'm interested in freelance opportunities and internship positions.",
-      intro2:    "However, if you have other requests or questions, don't hesitate to contact me!",
+      intro1:    "I'm open to freelance projects and collaborations on AI agents, 3D talking avatars and Vietnamese TTS.",
+      intro2:    "If you have an idea, a question, or just want to talk about AI, don't hesitate to contact me!",
     },
 
     /* ── Footer ── */
@@ -329,8 +329,8 @@ const translations = {
     contact: {
       title:     'liên-hệ',
       cardTitle: 'Nhắn tin cho tôi',
-      intro1:    'Tôi quan tâm đến các cơ hội freelance và vị trí thực tập.',
-      intro2:    'Tuy nhiên, nếu bạn có yêu cầu hoặc câu hỏi khác, đừng ngại liên hệ với tôi!',
+      intro1:    'Tôi sẵn sàng nhận dự án freelance và hợp tác về AI agent, avatar 3D biết nói và TTS tiếng Việt.',
+      intro2:    'Nếu bạn có ý tưởng, câu hỏi hay chỉ muốn trao đổi về AI, đừng ngại liên hệ với tôi!',
     },
 
     /* ── Footer ── */
