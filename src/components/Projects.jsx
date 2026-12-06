@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import projects from '../data/projects';
 import { useLang } from '../i18n/LanguageContext';
 import ProjectDetail from './ProjectDetail';
@@ -94,17 +94,30 @@ function ProjectCard({ project, pTrans, btnLive, btnCode, btnSoon, onOpenDetail 
   );
 }
 
+const PER_PAGE = 6;
+
 /* ── Projects section ── */
 export default function Projects() {
   const { t } = useLang();
   const p = t.projects;
   const [activeProject, setActiveProject] = useState(null);
+  const [page, setPage] = useState(0);
+  const sectionRef = useRef(null);
+
+  const pageCount = Math.ceil(projects.length / PER_PAGE);
+  const start = page * PER_PAGE;
+  const pageProjects = projects.slice(start, start + PER_PAGE);
+
+  const goTo = (next) => {
+    setPage(next);
+    sectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   /* Find translation by index matching projects array */
   const getTranslation = (idx) => p.items[idx] || { title: projects[idx].title, desc: projects[idx].desc };
 
   return (
-    <section className="section" id="projects">
+    <section className="section" id="projects" ref={sectionRef}>
       <div className="container">
         <div className="section__header">
           <h2 className="section__title">
@@ -117,11 +130,11 @@ export default function Projects() {
         </div>
 
         <div className="projects__grid">
-          {projects.map((proj, i) => (
+          {pageProjects.map((proj, i) => (
             <ProjectCard
               key={proj.id}
               project={proj}
-              pTrans={getTranslation(i)}
+              pTrans={getTranslation(start + i)}
               btnLive={p.live}
               btnCode={p.code}
               btnSoon={p.comingSoon}
@@ -129,6 +142,37 @@ export default function Projects() {
             />
           ))}
         </div>
+
+        {pageCount > 1 && (
+          <nav className="pagination mono" aria-label="Projects pages">
+            <button
+              className="pagination__btn"
+              onClick={() => goTo(page - 1)}
+              disabled={page === 0}
+              aria-label="Previous page"
+            >
+              &lt;
+            </button>
+            {Array.from({ length: pageCount }, (_, i) => (
+              <button
+                key={i}
+                className={`pagination__btn${i === page ? ' pagination__btn--active' : ''}`}
+                onClick={() => goTo(i)}
+                aria-current={i === page ? 'page' : undefined}
+              >
+                {i + 1}
+              </button>
+            ))}
+            <button
+              className="pagination__btn"
+              onClick={() => goTo(page + 1)}
+              disabled={page === pageCount - 1}
+              aria-label="Next page"
+            >
+              &gt;
+            </button>
+          </nav>
+        )}
       </div>
 
       {/* Detail modal */}
