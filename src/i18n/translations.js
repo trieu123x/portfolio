@@ -19,14 +19,14 @@ const translations = {
     hero: {
       roles: [
         'AI Engineer & ML Developer',
-        'RAG Systems Builder',
+        'AI Agent Builder',
         '3D Gaussian Avatar Developer',
         'Vietnamese TTS Developer',
         'Computer Vision Developer',
       ],
       greeting: 'is a',
       desc1:    '// Passionate about Generative AI',
-      desc2:    '// Building RAG, 3D talking avatars & TTS',
+      desc2:    '// Building AI agents, 3D talking avatars & TTS',
       contactBtn: 'Contact me !!',
       githubBtn:  'my-git',
       status:     'Currently working on AI projects',
@@ -187,14 +187,14 @@ const translations = {
     hero: {
       roles: [
         'Kỹ sư AI & Lập trình viên ML',
-        'Xây dựng hệ thống RAG',
+        'Xây dựng AI Agent',
         'Lập trình viên Avatar 3D Gaussian',
         'Lập trình viên TTS tiếng Việt',
         'Lập trình viên Computer Vision',
       ],
       greeting: 'là một',
       desc1:    '// Đam mê với Generative AI',
-      desc2:    '// Xây dựng RAG, avatar 3D biết nói & TTS',
+      desc2:    '// Xây dựng AI agent, avatar 3D biết nói & TTS',
       contactBtn: 'Liên hệ ngay !!',
       githubBtn:  'GitHub của tôi',
       status:     'Đang làm việc trên các dự án AI',
