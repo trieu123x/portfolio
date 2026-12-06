@@ -27,6 +27,21 @@ const skills = [
     ],
   },
   {
+    id: 'avatar-speech',
+    title: '3D Avatar & Speech AI',
+    items: [
+      '3D Gaussian Splatting (gsplat)',
+      'FLAME Head Model',
+      'FlashAvatar',
+      'Face Tracking (metrical-tracker, RealDenseFace)',
+      'Audio-to-Expression (ARKit Blendshapes)',
+      'Real-time Avatar Streaming (WebSocket)',
+      'TTS: VITS + XPhoneBERT',
+      'Vietnamese G2P (viphoneme)',
+      'Voice Fine-tuning',
+    ],
+  },
+  {
     id: 'frameworks',
     title: 'Frameworks',
     items: [
@@ -68,6 +83,8 @@ const skills = [
       'SSE (Streaming)',
       'Celery Worker',
       'NVIDIA CUDA',
+      'Cloud GPU Training (NVIDIA A40)',
+      'Gradio',
     ],
   },
   {
@@ -90,6 +107,7 @@ const skills = [
       'Train/Val Accuracy',
       'Recall@K / MRR / NDCG',
       'Faithfulness & Citation Coverage',
+      'PSNR / Mask IoU',
     ],
   },
   {
