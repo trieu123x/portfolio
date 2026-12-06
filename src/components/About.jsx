@@ -52,7 +52,7 @@ export default function About() {
                 <br />
                 &nbsp;&nbsp;&nbsp;&nbsp;<span className="mono accent">"role"</span>
                 <span className="mono">: </span>
-                <span className="mono">"AI Engineer",</span>
+                <span className="mono">"AI & Software Engineer",</span>
                 <br />
                 &nbsp;&nbsp;&nbsp;&nbsp;<span className="mono accent">"gpa"</span>
                 <span className="mono">: </span>
@@ -67,9 +67,11 @@ export default function About() {
                 <br />
                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"GenAI",</span>
                 <br />
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"RAG",</span>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"AI Agents",</span>
                 <br />
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"CV"</span>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"3D Avatar",</span>
+                <br />
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">"TTS"</span>
                 <br />
                 &nbsp;&nbsp;&nbsp;&nbsp;<span className="mono">]</span>
                 <br />
