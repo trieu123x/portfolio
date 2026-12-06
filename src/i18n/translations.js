@@ -30,7 +30,7 @@ const translations = {
       contactBtn: 'Contact me !!',
       githubBtn:  'my-git',
       status:     'Currently working on AI projects',
-      workingOn:  'Currently working on\n  AI-workforce system',
+      workingOn:  'Currently working on\n  Matching SaaS',
     },
 
     /* ── Quote ── */
@@ -198,7 +198,7 @@ const translations = {
       contactBtn: 'Liên hệ ngay !!',
       githubBtn:  'GitHub của tôi',
       status:     'Đang làm việc trên các dự án AI',
-      workingOn:  'Đang phát triển\n  Hệ thống AI-workforce',
+      workingOn:  'Đang phát triển\n  Matching SaaS',
     },
 
 
