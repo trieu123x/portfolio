@@ -16,23 +16,10 @@ function SkillGroup({ group, titleOverride }) {
   );
 }
 
-/* Mapping between skills data IDs and translation group order */
-const GROUP_ORDER = ['ai-ml', 'languages', 'frameworks', 'data-db', 'tools', 'model-eval'];
-
 /* ── Skills section ── */
 export default function Skills() {
   const { t } = useLang();
   const s = t.skills;
-
-  /* Build a translated title map by id */
-  const titleMap = {
-    'ai-ml':        s.groups[0]?.title,
-    'languages':    s.groups[1]?.title,
-    'frameworks':   s.groups[2]?.title,
-    'data-db':      s.groups[3]?.title,
-    'tools':        s.groups[4]?.title || skills.find(g => g.id === 'tools')?.title,
-    'model-eval':   s.groups[5]?.title || skills.find(g => g.id === 'model-eval')?.title,
-  };
 
   return (
     <section className="section" id="skills">
@@ -59,7 +46,7 @@ export default function Skills() {
               <SkillGroup
                 key={group.id}
                 group={group}
-                titleOverride={titleMap[group.id]}
+                titleOverride={s.groups[group.id]}
               />
             ))}
           </div>

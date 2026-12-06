@@ -926,21 +926,21 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--border);
 }
 
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
 .skill-list li {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   color: var(--text);
-  padding: 0.2rem 0;
-  position: relative;
-  padding-left: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.2rem 0.55rem;
+  background: var(--bg);
+  transition: border-color var(--transition), color var(--transition);
 }
-.skill-list li::before {
-  content: '▸';
-  position: absolute;
-  left: 0;
-  color: var(--accent);
-  font-size: 0.7rem;
-  top: 0.25rem;
-}
+.skill-list li:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ══════════════════════════════════════════
    ABOUT

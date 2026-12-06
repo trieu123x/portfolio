@@ -122,12 +122,14 @@ const translations = {
     /* ── Skills ── */
     skills: {
       title: 'skills',
-      groups: [
-        { title: 'AI / ML' },
-        { title: 'Languages' },
-        { title: 'Frameworks & Tools' },
-        { title: 'Databases & Infra' },
-      ],
+      groups: {
+        'genai':                'GenAI & Agents',
+        'vision-3d':            'Computer Vision & 3D',
+        'speech':               'Speech & Talking Avatar',
+        'languages-frameworks': 'Languages & Frameworks',
+        'backend-infra':        'Backend & Infra',
+        'tools-gpu':            'Tools & GPU',
+      },
     },
 
     /* ── About ── */
@@ -291,12 +293,14 @@ const translations = {
     /* ── Skills ── */
     skills: {
       title: 'kỹ-năng',
-      groups: [
-        { title: 'AI / ML' },
-        { title: 'Ngôn ngữ lập trình' },
-        { title: 'Frameworks & Công cụ' },
-        { title: 'Cơ sở dữ liệu & Hạ tầng' },
-      ],
+      groups: {
+        'genai':                'GenAI & Agent',
+        'vision-3d':            'Thị giác máy tính & 3D',
+        'speech':               'Giọng nói & Avatar biết nói',
+        'languages-frameworks': 'Ngôn ngữ & Framework',
+        'backend-infra':        'Backend & Hạ tầng',
+        'tools-gpu':            'Công cụ & GPU',
+      },
     },
 
     /* ── About ── */
